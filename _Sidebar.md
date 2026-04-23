@@ -1,5 +1,5 @@
 [[Home]]
-<details open>
+<details>
   <summary><b>Architecture</b></summary>
 
 * [[Architecture-Overview]]
