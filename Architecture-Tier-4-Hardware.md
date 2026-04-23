@@ -15,9 +15,9 @@ The hardware layer implements the virtual circuitry. Its primary goals are preci
 
 ### Core Components
 
-- [[Architecture: Tier 4 - 6502 CPU Deep-Dive|Architecture-Tier-4-CPU-Deep-Dive]] (How instructions, interrupts, and cycles are emulated).
-- [[Architecture: Tier 4 - Speaker System Deep-Dive|Architecture-Tier-4-Speaker-System-Deep-Dive]] (How memory pokes become sound).
-- [[Architecture: Tier 4 - Disk System Deep-Dive|Architecture-Tier-4-Disk-System-Deep-Dive]] (How the stepper motor and bit-stream timing are emulated).
+- [[Architecture: Tier 4 - 6502 CPU|Architecture-Tier-4-CPU]] (How instructions, interrupts, and cycles are emulated).
+- [[Architecture: Tier 4 - Speaker System|Architecture-Tier-4-Speaker-System]] (How memory pokes become sound).
+- [[Architecture: Tier 4 - Disk System|Architecture-Tier-4-Disk-System]] (How the stepper motor and bit-stream timing are emulated).
 
 ### Slot-Based Modular Hardware (The Peripheral ABI)
 
@@ -30,4 +30,4 @@ LinApple treats everything as a peripheral. Each peripheral implements the `Peri
   - [[Architecture: Tier 4 - Slot 0 System Hardware|Architecture-Tier-4-Slot-0-System-Hardware]]
 
 ---
-**[Back: Core API](Architecture-Tier-3-Core-API)** | **Next: [6502 CPU Deep-Dive](Architecture-Tier-4-CPU-Deep-Dive)**
+**[Back: Core API](Architecture-Tier-3-Core-API)** | **Next: [6502 CPU](Architecture-Tier-4-CPU)**

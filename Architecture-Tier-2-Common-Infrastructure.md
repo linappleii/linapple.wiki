@@ -31,4 +31,4 @@ A common utility for scanning and filtering Apple II media.
 - **Probing Logic:** Analyzes file headers to distinguish between ProDOS and DOS 3.3 images.
 
 ---
-**[Back: Tier 2 Overview](Architecture-Tier-2-Frontend)** | **Next: [Event Handling](Architecture-Tier-2-Event-Handling-Deep-Dive)**
+**[Back: Tier 2 Overview](Architecture-Tier-2-Frontend)** | **Next: [Event Handling](Architecture-Tier-2-Event-Handling)**

@@ -1,4 +1,4 @@
-# Architecture: Tier 4 - WOZ Disk Format Deep-Dive
+# Architecture: Tier 4 - WOZ Disk Format
 
 The **WOZ** format (specifically Version 2.0) is the modern standard for flux-accurate Apple II disk imaging. Unlike simpler formats, WOZ captures the exact bitstream timing and copy-protection tricks used by original software.
 
@@ -33,4 +33,4 @@ When the hardware layer requests a track via `read_track`:
 3. It populates the 6656-byte `trackimage` with normalized GCR nibbles, ensuring that timing-sensitive protections (like "half-tracking" or "long tracks") are preserved for the CPU.
 
 ---
-**[Back: Disk System Deep-Dive](Architecture-Tier-4-Disk-System-Deep-Dive)** | **Next: [Sector-Based Formats (DSK, DO, PO)](Architecture-Tier-4-Disk-Format-Sector-DSK-PO-DO)**
+**[Back: Disk System](Architecture-Tier-4-Disk-System)** | **Next: [Sector-Based Formats (DSK, DO, PO)](Architecture-Tier-4-Disk-Format-Sector-DSK-PO-DO)**

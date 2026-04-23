@@ -14,7 +14,7 @@ Any frontend implementation (SDL3, Qt, Headless, Emscripten) is responsible for 
 ## Detailed Documents
 
 - [[Architecture: Tier 2 - Common Infrastructure|Architecture-Tier-2-Common-Infrastructure]]: Shared application logic like `AppController` and `AppConfig` that stays the same regardless of the host library.
-- [[Architecture: Tier 2 - Event Handling Deep-Dive|Architecture-Tier-2-Event-Handling-Deep-Dive]]: How host signals (from SDL3, Qt, etc.) are captured and translated into emulator intent.
+- [[Architecture: Tier 2 - Event Handling|Architecture-Tier-2-Event-Handling]]: How host signals (from SDL3, Qt, etc.) are captured and translated into emulator intent.
 - [[Architecture: Tier 2 - Frontend Implementations|Architecture-Tier-2-Implementations]]: Comparisons between current and future frontend implementations (SDL3, Qt, Headless).
 
 ---

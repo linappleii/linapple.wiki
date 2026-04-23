@@ -1,4 +1,4 @@
-# Architecture: Tier 1 - User (I/O) Deep-Dive
+# Architecture: Tier 1 - User (I/O)
 
 Tier 1 is the **User Interaction Layer**. It acts as the bridge between the physical world of the host system (files, keyboards, monitors, and audio hardware) and the virtualized world of the Apple II emulator.
 

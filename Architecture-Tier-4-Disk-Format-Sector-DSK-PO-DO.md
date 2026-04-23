@@ -27,4 +27,4 @@ When the CPU writes to a sector-based disk:
 3. The driver writes those 256 bytes back to the specific offset in the host file.
 
 ---
-**[Back: WOZ Format Deep-Dive](Architecture-Tier-4-Disk-Format-WOZ)** | **Next: [Nibblized Formats (NIB, NB2)](Architecture-Tier-4-Disk-Format-Nibblized-NIB-NB2)**
+**[Back: WOZ Format](Architecture-Tier-4-Disk-Format-WOZ)** | **Next: [Nibblized Formats (NIB, NB2)](Architecture-Tier-4-Disk-Format-Nibblized-NIB-NB2)**

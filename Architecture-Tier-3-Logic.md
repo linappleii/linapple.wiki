@@ -34,4 +34,4 @@ The Peripheral Manager (`src/core/Peripheral.cpp`) is responsible for routing al
 The Core Bridge monitors peripheral activity. If a disk is spinning (`Peripheral_IsAnyActive()`) and the system doesn't need audio/video precision, the core engages "Turbo" mode, executing multiple frames per host refresh to speed up disk loading.
 
 ---
-**[Back: Event Handling](Architecture-Tier-2-Event-Handling-Deep-Dive)** | **Next: [Core API](Architecture-Tier-3-Core-API)**
+**[Back: Event Handling](Architecture-Tier-2-Event-Handling)** | **Next: [Core API](Architecture-Tier-3-Core-API)**
