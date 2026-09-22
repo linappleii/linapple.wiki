@@ -1,5 +1,9 @@
 [[Home]]
 <details>
+  <summary><b>Redesign</b></summary>
+* [[Problem Statement]]
+</details>
+<details>
   <summary><b>Architecture</b></summary>
 
 * [[Architecture-Overview]]
