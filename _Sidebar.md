@@ -1,6 +1,7 @@
 [[Home]]
 <details>
   <summary><b>Redesign</b></summary>
+
 * [[Problem Statement]]
 </details>
 <details>
