@@ -3,6 +3,7 @@
   <summary><b>Redesign</b></summary>
 
 * [[Problem Statement]]
+* [[Competitive Research]]
 </details>
 <details>
   <summary><b>Architecture</b></summary>
