@@ -12,7 +12,7 @@
 * [[Architecture-Fonts]]
 * Tier 1
   * [[User IO|Architecture-Tier-1-User-IO]]
-* Tier 2</summary>
+* Tier 2
   * [[Common Infrastructure|Architecture-Tier-2-Common-Infrastructure]]
   * [[Event Handling|Architecture-Tier-2-Event-Handling]]
   * [[Frontend|Architecture-Tier-2-Frontend]]
